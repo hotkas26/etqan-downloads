@@ -1,0 +1,5 @@
+{
+  "name": "etqan-download",
+  "main": "etqan_worker_fixed.js",
+  "compatibility_date": "2026-12-29"
+}
